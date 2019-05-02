@@ -34,13 +34,17 @@ Al directorio bin del JDK y el JRE respectivamente:
 2. En el proyecto de Eclipse:
     Una vez creado el proyecto en el IDE Eclipse:
 
-    * Agregar al JAVA BUILD PATH el fichero gdal.jar (Add External JARs) 
-      `C:\[Directorio GDAL]\GDAL\java `
-      en el JAVA BUILD PATH Libraries del proyecto. 
-Agregar la carpeta (Add External Class Folder) que contiene los dll copiados, desde el GDAL al JAVA BUILD Path Libraries C:\Program Files\GDAL
+**Agregar al JAVA BUILD PATH**
 
+    *El fichero gdal.jar (Add External JARs) 
+`C:\[Directorio GDAL]\GDAL\java`
+      
+    *El directorio que contiene los dll copiados en el paso 1.(Add External Class Folder)
+`C:\Program Files\GDAL`
+
+       <img src="https://github.com/ycastiblancor/Java-GDAL/blob/master/images/Eclipse1.PNG" alt="alt text" width="600" height="300">
 		
-	2.3 probar los ejemplos:
+Probar los ejemplos:
 	 con gdalinfo.java: https://github.com/nasa/World-Wind-Java/blob/master/GDAL/GDAL-1.7.2/swig/java/apps/gdalinfo.java
 	 
 	2.4 para las transformaciones, agregar esta clase al proyecto: ogr2ogr

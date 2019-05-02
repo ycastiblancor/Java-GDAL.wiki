@@ -27,7 +27,7 @@ Basándome en esta [publicación](https://gis.stackexchange.com/questions/287028
 
    Al directorio bin del JDK y el JRE respectivamente:
      *   `C:\[Directorio JDK]\Java\jdk1.8.0_171\bin`		`
-     *   `C:\[Directorio JDK]\Java\jre1.8.0_191\bin`
+     *   `C:\[Directorio JRE]\Java\jre1.8.0_191\bin`
 
 	
 2. Una vez creado el proyecto en el IDE Eclipse.

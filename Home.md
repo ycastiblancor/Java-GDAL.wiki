@@ -15,24 +15,29 @@ Integrar esta librería en una aplicación en Java, si bien puede ser algo senci
 * Instalar [GDAL](https://github.com/ycastiblancor/Java-GDAL/wiki/Utilizar-GDAL-en-Eclipse-(Windows-10)) 
 ***
 
-Vincular GDAL con Java
-basados en esta [publicación](https://gis.stackexchange.com/questions/287028/how-to-set-up-gdal-java-bindings-for-windows-with-osgeo4w), resumo lo siguiente:
+# Vincular GDAL con Java
+Basándome en esta [publicación](https://gis.stackexchange.com/questions/287028/how-to-set-up-gdal-java-bindings-for-windows-with-osgeo4w), resumo lo siguiente:
 
 1. Copiar y pegar los siguientes dll:
-gdalconstjni.dll
-gdaljni.dll
-ogrjni.dll
-osrjni.dll
+ * gdalconstjni.dll
+ * gdaljni.dll
+ * ogrjni.dll
+ * osrjni.dll
+
 Ubicadas en: 
-C:\[Directorio Instalacion GDAL]\GDAL 
+`C:\[Directorio GDAL]\GDAL`
 
 Al directorio bin del JDK y el JRE respectivamente:
-C:\[Directorio JDK]\Java\jdk1.8.0_171\bin		
-C:\[Directorio JDK]\Java\jre1.8.0_191\bin
+* `C:\[Directorio JDK]\Java\jdk1.8.0_171\bin`		`
+* `C:\[Directorio JDK]\Java\jre1.8.0_191\bin`
 	
 2. En el proyecto de Eclipse:
-		Agregar el fichero(Add External JARs) gdal.jar de  C:\Program Files\GDAL\java en el JAVA BUILD PATH Libraries del proyecto. 
-		Agregar la carpeta (Add External Class Folder) que contiene los dll copiados, desde el GDAL al JAVA BUILD Path Libraries C:\Program Files\GDAL
+    Una vez creado el proyecto en el IDE Eclipse:
+
+    * Agregar al JAVA BUILD PATH el fichero gdal.jar (Add External JARs) 
+      `C:\[Directorio GDAL]\GDAL\java `
+      en el JAVA BUILD PATH Libraries del proyecto. 
+Agregar la carpeta (Add External Class Folder) que contiene los dll copiados, desde el GDAL al JAVA BUILD Path Libraries C:\Program Files\GDAL
 
 		
 	2.3 probar los ejemplos:

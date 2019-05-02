@@ -10,6 +10,7 @@ Integrar esta librería en una aplicación en Java, si bien puede ser algo senci
 * Python. Mi versión: versión 3.7 
 * JDK. Mi versión: jdk1.8.0_191
 * Eclipse. Mi versión: 2019-03 (4.11.0)
+* GDAL
 ***
 
 ## INSTALAR GDAL

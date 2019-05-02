@@ -29,7 +29,7 @@ ver más opciones [aquí](https://morphocode.com/using-ogr2ogr-convert-data-form
 
 2. Usar el dataset disponible [aquí](https://github.com/ycastiblancor/Java-GDAL/tree/master/dataset/CARTOCIUDAD_CALLEJERO_LAS_PALMAS)
 
-3. Crear clase de prueba: [test2.java](https://github.com/ycastiblancor/Java-GDAL/blob/master/src/test2.java)
+3. Crear y ejecutar clase de prueba: [test2.java](https://github.com/ycastiblancor/Java-GDAL/blob/master/src/test2.java)
 
-FIN
+
 ***

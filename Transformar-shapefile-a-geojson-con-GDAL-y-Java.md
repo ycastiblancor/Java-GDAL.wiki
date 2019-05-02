@@ -24,3 +24,11 @@ ver más opciones [aquí](https://morphocode.com/using-ogr2ogr-convert-data-form
 
 ## A través de una aplicación Java.
 
+1. Agregar al proyecto Java la clase ogr2ogr disponible [aquí](https://github.com/nasa/World-Wind-Java/blob/master/GDAL/GDAL-1.7.2/swig/java/apps/ogr2ogr.java)
+
+2. Usar el dataset disponible [aquí](https://github.com/ycastiblancor/Java-GDAL/tree/master/dataset/CARTOCIUDAD_CALLEJERO_LAS_PALMAS)
+
+3. Crear clase de prueba: [test2.java](https://github.com/ycastiblancor/Java-GDAL/blob/master/src/test2.java)
+
+FIN
+***

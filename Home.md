@@ -12,7 +12,7 @@ Integrar esta librería en una aplicación en Java, si bien puede ser algo senci
 * Python. Mi versión: versión 3.7 
 * JDK. Mi versión: jdk1.8.0_191
 * Eclipse. Mi versión: 2019-03 (4.11.0)
-* Instalar [GDAL](https://github.com/ycastiblancor/Java-GDAL/wiki/Utilizar-GDAL-en-Eclipse-(Windows-10)) 
+* Instalar [GDAL](https://github.com/ycastiblancor/Java-GDAL/wiki/Instalar-GDAL--(Windows-10)) 
 ***
 
 # Vincular GDAL con Java

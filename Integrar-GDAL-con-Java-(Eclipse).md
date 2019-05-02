@@ -37,7 +37,7 @@ Basándome en esta [publicación](https://gis.stackexchange.com/questions/287028
      * El fichero gdal.jar (Add External JARs) 
        `C:\[Directorio GDAL]\GDAL\java`
      
-     * El directorio que contiene los dll copiados en el paso 1.(Add External Class Folder)
+     * El directorio que contiene los dll copiados en el paso 1. (en la opción: Add External Class Folder)
        `C:\Program Files\GDAL`
 
       <img src="https://github.com/ycastiblancor/Java-GDAL/blob/master/images/Eclipse1.PNG" alt="alt text" width="600" height="400">

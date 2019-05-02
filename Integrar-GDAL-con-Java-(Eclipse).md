@@ -1,5 +1,6 @@
-GDAL (Geospatial Data Abstraction Library) es una librería creada por OSGEO project (https://www.gdal.org/), que permite editar, crear y transformar datos geoespaciales ráster y vectoriales. Esta librería está liberada bajo la licencia X/MIT https://es.wikipedia.org/wiki/Licencia_MIT de OSGeo-
-Contiene una gran variedad de líneas de comandos (CLI) para el procesamiento de datos geográficos.
+GDAL (Geospatial Data Abstraction Library) es una librería creada por OSGEO project (https://www.gdal.org/), que permite editar, crear y transformar datos geoespaciales ráster y vectoriales. Esta librería está liberada bajo la licencia [X/MIT](https://es.wikipedia.org/wiki/Licencia_MIT) de OSGeo.
+
+Contiene una gran variedad de líneas de comandos ([Utilities](https://www.gdal.org/gdal_utilities.html)) para el procesamiento de datos geográficos.
 
 Integrar esta librería en una aplicación en Java, si bien puede ser algo sencillo, hay algunos elementos a considerar.
 ***

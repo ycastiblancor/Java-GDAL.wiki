@@ -44,11 +44,18 @@ Una vez creado el proyecto en el IDE Eclipse.
 
    <img src="https://github.com/ycastiblancor/Java-GDAL/blob/master/images/Eclipse1.PNG" alt="alt text" width="600" height="400">
 		
-3. Probar los ejemplos:
+3. Probar el siguiente ejemplo:
 
 Descargar la clase de gdalinfo [aquí](https://github.com/nasa/World-Wind-Java/blob/master/GDAL/GDAL-1.7.2/swig/java/apps/gdalinfo.java)
 
-	 
+Resultado:
+   <img src="https://github.com/ycastiblancor/Java-GDAL/blob/master/images/gdalInfo.PNG" alt="alt text" width="600" height="400">
+
+4. Transformar .shp a .geojson con GDAL y Java
+
+Cuando es necesario realizar una transformación de ficheros shapefiles (.shp) a ficheros geojson, podemos recurrir a dos 
+
+
 	2.4 para las transformaciones, agregar esta clase al proyecto: ogr2ogr
 		https://github.com/nasa/World-Wind-Java/blob/master/GDAL/GDAL-1.7.2/swig/java/apps/ogr2ogr.java	
 		

@@ -15,11 +15,12 @@ Integrar esta librería en una aplicación en Java, si bien puede ser algo senci
 ## INSTALAR GDAL
 
 1. En la web de [GISInternals Support Site](http://www.gisinternals.com/release.php). 
-Ubicar el más reciente y estable release para gdal. Tener en cuenta el tipo de procesador **(win32/x64)**
+Ubicar el más reciente y estable release para gdal. 
+    * Tener en cuenta el tipo de procesador (win32/x64).
 
-        <img src="https://github.com/ycastiblancor/Java-GDAL/blob/master/images/GISInternals1.PNG" alt="alt text" width="600" height="30">
+        <img src="https://github.com/ycastiblancor/Java-GDAL/blob/master/images/GISInternals1.PNG" alt="alt text" width="600" height="200">
 
-1. Una vez elegido el release, de la página resultante, identificar los siguientes ficheros:
+2. Una vez elegido el release, de la página resultante, identificar los siguientes ficheros:
     * Generic installer for the GDAL core components
 
         <img src="https://github.com/ycastiblancor/Java-GDAL/blob/master/images/GISInternals2.PNG" alt="alt text" width="600" height="60">
@@ -40,12 +41,12 @@ Ubicar el más reciente y estable release para gdal. Tener en cuenta el tipo de 
 * Instalar en segunda instancia el fichero _GDAL-2.4.0.win-amd64-py3.7.msi _
 
 * Agregar las variables de entorno
-GDAL_DATA
-`C:\Program Files\GDAL\gdal-data`
-GDAL_DRIVER_PATH 
-`C:\Program Files\GDAL\gdalplugins`
-Añadir al Path: 	
-`C:\Program Files\GDAL`
+  * GDAL_DATA
+    `C:\Program Files\GDAL\gdal-data`
+  * GDAL_DRIVER_PATH 
+    `C:\Program Files\GDAL\gdalplugins`
+  * Añadir al Path: 	
+    `C:\Program Files\GDAL`
 
 * Probar en una terminal, la instalación de gdal
 `gdalinfo --version`

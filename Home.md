@@ -15,7 +15,58 @@ Integrar esta librería en una aplicación en Java, si bien puede ser algo senci
 * Instalar [GDAL](https://github.com/ycastiblancor/Java-GDAL/wiki/Utilizar-GDAL-en-Eclipse-(Windows-10)) 
 ***
 
-## INSTALAR GDAL
+Vincular GDAL con Java
+basados en esta [publicación](https://gis.stackexchange.com/questions/287028/how-to-set-up-gdal-java-bindings-for-windows-with-osgeo4w), resumo lo siguiente:
+
+1. Copiar y pegar los siguientes dll:
+gdalconstjni.dll
+gdaljni.dll
+ogrjni.dll
+osrjni.dll
+Ubicadas en: 
+C:\[Directorio Instalacion GDAL]\GDAL 
+
+Al directorio bin del JDK y el JRE respectivamente:
+C:\[Directorio JDK]\Java\jdk1.8.0_171\bin		
+C:\[Directorio JDK]\Java\jre1.8.0_191\bin
+	
+2. En el proyecto de Eclipse:
+		Agregar el fichero(Add External JARs) gdal.jar de  C:\Program Files\GDAL\java en el JAVA BUILD PATH Libraries del proyecto. 
+		Agregar la carpeta (Add External Class Folder) que contiene los dll copiados, desde el GDAL al JAVA BUILD Path Libraries C:\Program Files\GDAL
+
+		
+	2.3 probar los ejemplos:
+	 con gdalinfo.java: https://github.com/nasa/World-Wind-Java/blob/master/GDAL/GDAL-1.7.2/swig/java/apps/gdalinfo.java
+	 
+	2.4 para las transformaciones, agregar esta clase al proyecto: ogr2ogr
+		https://github.com/nasa/World-Wind-Java/blob/master/GDAL/GDAL-1.7.2/swig/java/apps/ogr2ogr.java	
+		
+	2.5 probar con otra clase lineas de comando GDAL para transformacion de información_
+
+		COMANDO GDAL DE TRANSFORMACIÓN EN CONSOLA:
+			ogr2ogr -f GeoJSON -t_srs crs:84 [name].geojson [name].shp
+		
+		CLASE DE PRUEBA DESDE JAVA
+		
+		import org.gdal.gdal.Dataset;
+		import org.gdal.gdal.gdal;
+		import org.gdal.*;
+
+		public class test2 {
+			
+			public static void main(String[] args)
+			{
+				/**
+				*  Comando de terminal para GDAL: Transformación de un shapefile a geopackage
+						ogr2ogr -f GPKG outp_gpkg.gpkg India_raods.shp
+				*/
+		String[] cmd = {"-t_srs", "CRS:84", "-f", "GPKG","C:\\pruebas\\manzanaGeoPackage.gpkg","C:\\pruebas\\MANZANA.shp"};
+		ogr2ogr.main(cmd);
+		System.out.println("Test2 DONE");
+			}
+			
+			
+		}
 
 
 

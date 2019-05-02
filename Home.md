@@ -51,7 +51,7 @@ Basándome en esta [publicación](https://gis.stackexchange.com/questions/287028
        <img src="https://github.com/ycastiblancor/Java-GDAL/blob/master/images/gdalInfo.PNG" alt="alt text" width="600" height="400">
 
 
-4. Transformar .shp a .geojson con GDAL y Java (seguir [enlace](https://morphocode.com/using-ogr2ogr-convert-data-formats-geojson-postgis-esri-geodatabase-shapefiles/))
+4. Transformar .shp a .geojson con GDAL y Java (seguir [enlace](https://github.com/ycastiblancor/Java-GDAL/wiki/Transformar-shapefile-a-geojson-con-GDAL-y-Java))
 
 
 

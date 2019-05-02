@@ -1,5 +1,3 @@
-# Transformar shapefile a geojson con GDAL y Java
-
 Dependiendo de las necesidades particulares de cada proyecto, en caso de realizar una transformación de ficheros shapefile (.shp) a ficheros .geojson, podemos recurrir a dos métodos basados en los [utilities](https://www.gdal.org/gdal_utilities.html) de GDAL :
 
 1. Directamente en consola.

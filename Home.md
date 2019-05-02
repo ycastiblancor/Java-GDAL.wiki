@@ -28,24 +28,26 @@ Ubicadas en:
 `C:\[Directorio GDAL]\GDAL`
 
 Al directorio bin del JDK y el JRE respectivamente:
-* `C:\[Directorio JDK]\Java\jdk1.8.0_171\bin`		`
-* `C:\[Directorio JDK]\Java\jre1.8.0_191\bin`
+*   `C:\[Directorio JDK]\Java\jdk1.8.0_171\bin`		`
+*   `C:\[Directorio JDK]\Java\jre1.8.0_191\bin`
 	
 2. En el proyecto de Eclipse:
-    Una vez creado el proyecto en el IDE Eclipse:
+Una vez creado el proyecto en el IDE Eclipse.
 
-**Agregar al JAVA BUILD PATH**
+* Agregar al JAVA BUILD PATH
 
-    *El fichero gdal.jar (Add External JARs) 
-`C:\[Directorio GDAL]\GDAL\java`
-      
-    *El directorio que contiene los dll copiados en el paso 1.(Add External Class Folder)
-`C:\Program Files\GDAL`
+   *El fichero gdal.jar (Add External JARs) 
+   `C:\[Directorio GDAL]\GDAL\java`
+     
+   *El directorio que contiene los dll copiados en el paso 1.(Add External Class Folder)
+   `C:\Program Files\GDAL`
 
-       <img src="https://github.com/ycastiblancor/Java-GDAL/blob/master/images/Eclipse1.PNG" alt="alt text" width="600" height="300">
+   <img src="https://github.com/ycastiblancor/Java-GDAL/blob/master/images/Eclipse1.PNG" alt="alt text" width="600" height="400">
 		
-Probar los ejemplos:
-	 con gdalinfo.java: https://github.com/nasa/World-Wind-Java/blob/master/GDAL/GDAL-1.7.2/swig/java/apps/gdalinfo.java
+3. Probar los ejemplos:
+
+Descargar la clase de gdalinfo [aquí](https://github.com/nasa/World-Wind-Java/blob/master/GDAL/GDAL-1.7.2/swig/java/apps/gdalinfo.java)
+
 	 
 	2.4 para las transformaciones, agregar esta clase al proyecto: ogr2ogr
 		https://github.com/nasa/World-Wind-Java/blob/master/GDAL/GDAL-1.7.2/swig/java/apps/ogr2ogr.java	

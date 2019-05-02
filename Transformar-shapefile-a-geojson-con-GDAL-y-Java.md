@@ -9,7 +9,7 @@ Instalar [GDAL](https://github.com/ycastiblancor/Java-GDAL/wiki/Instalar-GDAL--(
 
 ## Directamente en consola
 
-Es tan sencillo como ejecutar una consola de GDAL, agregar las siguiente línea y ejecutar:
+Es tan sencillo como ejecutar una consola de GDAL, agregar la siguiente línea y ejecutar:
 
 `> ogr2ogr -f "destination file_format" "destination_data" "source_data"`
 

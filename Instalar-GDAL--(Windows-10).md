@@ -34,22 +34,22 @@ Ubicar el más reciente y estable release para gdal.
         <img src="https://github.com/ycastiblancor/Java-GDAL/blob/master/images/GISInternals3.PNG" alt="alt text" width="600" height="400">
 
 
-* Instalar en primera instancia el fichero relacionado con _GDAL core components_.
+3. Instalar en primera instancia el fichero relacionado con _GDAL core components_.
 
-* Instalar en segunda instancia el fichero _GDAL-2.4.0.win-amd64-py3.7.msi _
+4. Instalar en segunda instancia el fichero _GDAL-2.4.0.win-amd64-py3.7.msi _
 
-* Agregar las variables de entorno
-  * GDAL_DATA
-    `C:\Program Files\GDAL\gdal-data`
-  * GDAL_DRIVER_PATH 
-    `C:\Program Files\GDAL\gdalplugins`
-  * Añadir al Path: 	
-    `C:\Program Files\GDAL`
+5. Agregar las variables de entorno
+   * GDAL_DATA
+     `C:\Program Files\GDAL\gdal-data`
+   * GDAL_DRIVER_PATH 
+     `C:\Program Files\GDAL\gdalplugins`
+   * Añadir al Path: 	
+     `C:\Program Files\GDAL`
 
-* Probar en una terminal, la instalación de gdal
-`gdalinfo --version`
-* Esto debe mostrarse como resultado
-`GDAL 2.2.3, released 2017/11/20`
+6. Probar en una terminal, la instalación de gdal
+     `gdalinfo --version`
+   * Esto debe mostrarse como resultado
+     `GDAL 2.2.3, released 2017/11/20`
 
 
 
